@@ -1,0 +1,27 @@
+{
+  "artifacts": {
+    "results/detector_comparison_table.csv": {
+      "bytes": 3134,
+      "sha256": "5a8e33fedf9ce2461116d1e4938ae8885b067161718f5bf4b48cb8c44ae075e7"
+    },
+    "results/esl_fairness_table.csv": {
+      "bytes": 4853,
+      "sha256": "28b47d76276fbd481bbad11474ac5cdf7e034dff36677b9486c7384c9040b0f8"
+    },
+    "results/mechanistic_decomposition_table.csv": {
+      "bytes": 1410,
+      "sha256": "2d5e28e46054680ccf12ff1164f3a2ec0fee74785fdf0eade984baebec8ac11a"
+    },
+    "results/stage5_summary.json": {
+      "bytes": 131715,
+      "sha256": "cb3c2d6fe175a380721fe20e9ea9c0609b26d0529fe6b08b040ba3fdc43ed04e"
+    }
+  },
+  "code_hash": "9bb5fb3a5db7fa805a7aafa2fdbce9be810f1940b12b226f47fb8c04cfa92d2b",
+  "generated_utc": "2026-12-07T08:46:44.983848+00:00",
+  "locked_schema_name": "SCHEMA_45",
+  "mode": "honest_negative",
+  "script_sha256": "6dd237a9a116a33d875870cc3086a59a2afbf8a17b3c646908323a5c4ebf4503",
+  "seed": 20261206,
+  "stage": "stage5_analysis"
+}

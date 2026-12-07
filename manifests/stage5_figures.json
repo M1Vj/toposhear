@@ -1,0 +1,48 @@
+{
+  "artifacts": {
+    "figures/fig1_mechanistic_decomposition.png": {
+      "bytes": 389359,
+      "sha256": "f884ad4a6fe2cca10d209a9be1914634f7e2ca117ddb5a1343373683a4814457"
+    },
+    "figures/fig1_mechanistic_decomposition.svg": {
+      "bytes": 147667,
+      "sha256": "d3aa952325fdb65a8b8275bec0ad09c51b368802e74f023b3f5793556235b9ef"
+    },
+    "figures/fig2_confound_and_nulls.png": {
+      "bytes": 392646,
+      "sha256": "1fdf0992d96741e7b296733a1433f9db0178e53d87ec09ca165b7557b921ed83"
+    },
+    "figures/fig2_confound_and_nulls.svg": {
+      "bytes": 137643,
+      "sha256": "5766e6f7b321e33023738b51307728eaaddf501bc1dc39d16081e68aed74c3c7"
+    },
+    "figures/fig3_ood_and_ease_robustness.png": {
+      "bytes": 256199,
+      "sha256": "b5ad587553abc54bbe503dd99a03a1587517c785be557768324d6b0f9dc1e9a7"
+    },
+    "figures/fig3_ood_and_ease_robustness.svg": {
+      "bytes": 105100,
+      "sha256": "6d423124efc2e9c2680b5ef7e84985a27b2b652a5a5bbfdc2e63bda2feefb05d"
+    },
+    "figures/fig4_esl_fairness_and_isoppl.png": {
+      "bytes": 387020,
+      "sha256": "df93c369a7f25084ea549b3c4e90c4e218e8df1ee7f5cadcddfb21d8afd1e436"
+    },
+    "figures/fig4_esl_fairness_and_isoppl.svg": {
+      "bytes": 138205,
+      "sha256": "0c9c1c42c9a36626a191ab3c2341339297aafda1e8b26790e79023e18965a4d6"
+    },
+    "figures/fig5_cross_partition_coupling.png": {
+      "bytes": 354335,
+      "sha256": "4a4318aa37b185baedccfa5a31017f218061e3247295c9b61ffce38db22c3f1e"
+    },
+    "figures/fig5_cross_partition_coupling.svg": {
+      "bytes": 131685,
+      "sha256": "c03b6ec1e2ec3940f5daa14965c7b13fb018ed6e430a2fef5a1defe540d79d50"
+    }
+  },
+  "generated_utc": "2026-12-07T08:46:47.329779+00:00",
+  "mode": "honest_negative",
+  "script_sha256": "8846377e4a71cc66c2d19a09672f90d0c6dba733896146571b297c6c982122ac",
+  "stage": "stage5_figures"
+}

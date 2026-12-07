@@ -1,0 +1,93 @@
+{
+  "artifacts": {},
+  "burst": "b0_2a_raid",
+  "dataset": {
+    "filename": "train.csv",
+    "repo_id": "liamdugan/raid",
+    "revision": "865cac741884"
+  },
+  "generated_utc": "2026-12-06T10:38:23.687400+00:00",
+  "private_cache": {
+    "bytes": 8743353,
+    "name": "raid_candidates.parquet",
+    "rows": 14449,
+    "sha256": "b6b8255dee9ad6da0b2228f4671f6cfecd2b727091a755eb82141b1a6c7bfebc"
+  },
+  "status": "PASS",
+  "summary": {
+    "attack_counts_scanned": {
+      "alternative_spelling": 467985,
+      "article_deletion": 467985,
+      "homoglyph": 467985,
+      "insert_paragraphs": 467985,
+      "none": 467985,
+      "number": 467985,
+      "paraphrase": 467985,
+      "perplexity_misspelling": 467985,
+      "synonym": 467985,
+      "upper_lower": 467985,
+      "whitespace": 467985,
+      "zero_width_space": 467985
+    },
+    "chunks_read": 113,
+    "chunksize": 50000,
+    "eval_raid_attack_counts": {
+      "article_deletion": 900,
+      "none": 2200,
+      "paraphrase": 900,
+      "synonym": 900
+    },
+    "eval_raid_ood_models": {
+      "gpt3": 916,
+      "gpt4": 928,
+      "human": 1300,
+      "mistral": 864,
+      "mistral-chat": 892
+    },
+    "kept_by_slice": {
+      "calib": 3900,
+      "dev_fit": 2800,
+      "eval_raid": 4900,
+      "slice3_originals": 449,
+      "stage0_pilot": 2400
+    },
+    "kept_by_slice_is_ai": {
+      "calib_ai0": 2300,
+      "calib_ai1": 1600,
+      "dev_fit_ai0": 1400,
+      "dev_fit_ai1": 1400,
+      "eval_raid_ai0": 1300,
+      "eval_raid_ai1": 3600,
+      "slice3_originals_ai0": 449,
+      "stage0_pilot_ai0": 900,
+      "stage0_pilot_ai1": 1500
+    },
+    "kept_total_rows": 14449,
+    "pairwise_source_overlap": 0,
+    "total_raid_rows_scanned": 5615820,
+    "unique_source_ids_by_slice": {
+      "calib": 2300,
+      "dev_fit": 1400,
+      "eval_raid": 1655,
+      "slice3_originals": 449,
+      "stage0_pilot": 900
+    }
+  },
+  "telemetry": {
+    "bf16_supported": false,
+    "compute_capability": "7.5",
+    "cpu_count": 2,
+    "cuda_available": true,
+    "disk_free_gib": 235.55,
+    "gpu_name": "Tesla T4",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "ram_gib": 12.67,
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.0",
+    "utc": "2026-12-06T10:33:45.075315+00:00",
+    "vram_free_gib": 14.46,
+    "vram_total_gib": 14.56
+  },
+  "wall_seconds": 278.64
+}

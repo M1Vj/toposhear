@@ -1,0 +1,111 @@
+{
+  "artifacts": {
+    "results/b0_3_pilot_lm.parquet": {
+      "bytes": 322021,
+      "sha256": "ba964fa47e62248611ea277809892e3393b50251a06cbd0d162001fb0ec0672a"
+    },
+    "results/stage0_pilot_nullb.parquet": {
+      "bytes": 74879,
+      "sha256": "fdd30ba697f49f5a7fe0fee8c6fd21baecae445db6126f40f12ce206371f8c0c"
+    }
+  },
+  "burst": "b0_3_pilot_lm",
+  "generated_utc": "2026-12-06T16:17:39.576798+00:00",
+  "inputs": {
+    "pilot_cache_sha256": "2dd3c933957697661339094f40dd0e61be1881a96e8ac653b510db0bc19b57fb",
+    "pilot_rows_verified": 897
+  },
+  "outputs": {
+    "b0_3_pilot_lm": {
+      "bytes": 322021,
+      "columns": [
+        "doc_id",
+        "qwen_tokens",
+        "doc_mean_surprisal",
+        "doc_ppl",
+        "masked_surprisal_mc",
+        "masked_surprisal_mf",
+        "masked_surprisal",
+        "binoculars_ratio",
+        "binoculars_score",
+        "fast_detectgpt_score",
+        "relppr_base",
+        "relppr_inst",
+        "relppr_ratio",
+        "lapd_score",
+        "lapd_align_ratio",
+        "diveye_f1",
+        "diveye_f2",
+        "diveye_f3",
+        "diveye_f4",
+        "diveye_f5",
+        "diveye_f6",
+        "diveye_f7",
+        "diveye_f8",
+        "diveye_f9",
+        "cpd_k1_mean_logp",
+        "cpd_k1_score",
+        "phd_roberta_base",
+        "s1_static_c_h0_sum",
+        "s1_static_c_h0_mean",
+        "s1_static_c_h0_std",
+        "s1_static_c_h1_sum",
+        "s1_static_c_h1_count",
+        "s1_static_f_h0_sum",
+        "s1_static_f_h0_mean",
+        "s1_static_f_h0_std",
+        "s1_static_f_h1_sum",
+        "s1_static_f_h1_count",
+        "s1_static_all_h0_sum",
+        "s1_static_all_h0_mean",
+        "s1_static_all_h0_std",
+        "s1_static_all_h1_sum",
+        "s1_static_all_h1_count",
+        "phd_modernbert_large"
+      ],
+      "name": "b0_3_pilot_lm.parquet",
+      "rows": 897,
+      "sha256": "ba964fa47e62248611ea277809892e3393b50251a06cbd0d162001fb0ec0672a"
+    },
+    "stage0_pilot_nullb": {
+      "bytes": 74879,
+      "columns": [
+        "doc_id",
+        "M_C_hi_idx_json",
+        "M_C_lo_idx_json",
+        "NullB_idx_json",
+        "null_b_m"
+      ],
+      "name": "stage0_pilot_nullb.parquet",
+      "rows": 897,
+      "sha256": "fdd30ba697f49f5a7fe0fee8c6fd21baecae445db6126f40f12ce206371f8c0c"
+    }
+  },
+  "status": "PASS",
+  "summary": {
+    "mean_cpd_k1": 4.1031,
+    "mean_lapd": -3.4377,
+    "mean_phd_modernbert_large": 2.4572,
+    "mean_phd_roberta_base": 8.4769,
+    "null_b_full_budget_pct": 99.78,
+    "null_b_nonzero_pct": 100.0,
+    "rows": 897
+  },
+  "telemetry": {
+    "bf16_supported": false,
+    "compute_capability": "7.5",
+    "cpu_count": 2,
+    "cuda_available": true,
+    "disk_free_gib": 235.56,
+    "gpu_name": "Tesla T4",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "ram_gib": 12.67,
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.0",
+    "utc": "2026-12-06T16:13:24.501924+00:00",
+    "vram_free_gib": 14.46,
+    "vram_total_gib": 14.56
+  },
+  "wall_seconds": 257.27
+}

@@ -1,0 +1,101 @@
+{
+  "artifacts": {},
+  "burst": "b0_2b_nonraid",
+  "generated_utc": "2026-12-06T09:52:26.506706+00:00",
+  "private_cache": {
+    "bytes": 28451381,
+    "name": "nonraid_processed.parquet",
+    "rows": 18153,
+    "sha256": "990e06b1c582a64ff49cc0c5e83fcc3b621c98d842c65008cef3271020294518"
+  },
+  "spacy_n_process": 1,
+  "stats": {
+    "detectrl_x": {
+      "ai_courtesy_post_strip_count": 0,
+      "ai_strip_rate": 0.00067,
+      "ai_total": 6000,
+      "available_models": {
+        "deepseek-v3": 800,
+        "gemini-2.5-flash": 800,
+        "gpt-4o": 800,
+        "qwen-max": 800
+      },
+      "chosen_models_buffer_pairs": {
+        "deepseek-v3": 400,
+        "gemini-2.5-flash": 400,
+        "gpt-4o": 400,
+        "qwen-max": 400
+      },
+      "eligible": 3147,
+      "human_courtesy_post_strip_count": 0,
+      "human_strip_rate": 0.00117,
+      "human_total": 6000,
+      "json_files_scanned": 1,
+      "pattern_hits_ai": {
+        "2": 4
+      },
+      "pattern_hits_human": {
+        "1": 4,
+        "2": 3
+      },
+      "processed": 3200,
+      "retention": 0.9834
+    },
+    "ellipse": {
+      "eligible": 6469,
+      "processed": 6482,
+      "retention": 0.998
+    },
+    "mage": {
+      "eligible": 811,
+      "processed": 1200,
+      "retention": 0.6758
+    },
+    "persuade": {
+      "eligible": 1600,
+      "processed": 1600,
+      "retention": 1.0
+    },
+    "wi_cefr_a_ge_70pct": true,
+    "wi_locness_cefr_funnel": {
+      "A": {
+        "joint_eligible_pairs": 1177,
+        "retention_rate": 0.8231,
+        "total_pairs": 1430
+      },
+      "B": {
+        "joint_eligible_pairs": 1093,
+        "retention_rate": 0.9936,
+        "total_pairs": 1100
+      },
+      "C": {
+        "joint_eligible_pairs": 768,
+        "retention_rate": 0.9974,
+        "total_pairs": 770
+      },
+      "N": {
+        "eligible_docs": 50,
+        "retention_rate": 1.0,
+        "total_docs": 50
+      }
+    }
+  },
+  "status": "PASS",
+  "telemetry": {
+    "bf16_supported": false,
+    "compute_capability": "7.5",
+    "cpu_count": 2,
+    "cuda_available": true,
+    "disk_free_gib": 235.57,
+    "gpu_name": "Tesla T4",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "ram_gib": 12.67,
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.0",
+    "utc": "2026-12-06T09:42:00.325172+00:00",
+    "vram_free_gib": 14.46,
+    "vram_total_gib": 14.56
+  },
+  "wall_seconds": 628.81
+}

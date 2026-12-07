@@ -1,0 +1,140 @@
+{
+  "artifacts": {},
+  "burst": "b0_1_smoke",
+  "checks": {
+    "cpd_k1_qwen": {
+      "bos_token": null,
+      "gathered_bigrams": 12,
+      "input_ids_shape": [
+        12,
+        1
+      ],
+      "mean_k1_logp": -8.208,
+      "ok": true,
+      "unique_prev_tokens": 12
+    },
+    "datasets_and_parsers": {
+      "detectrl_x_courtesy_hits": 0,
+      "detectrl_x_en_test_hits": 0,
+      "detectrl_x_json_files": 31,
+      "detectrl_x_streamed": 500,
+      "mage_ai": 1,
+      "mage_checked": 813,
+      "mage_human": 812,
+      "ok": true,
+      "r3b4_synthetic_courtesy_flag": true,
+      "r3b4_synthetic_head": "I can help with that! Here is the requested paragraph: Climate models predict...",
+      "wi_edit_null_skip_ok": true,
+      "wi_http_head": 200
+    },
+    "deberta_v3_precision": {
+      "all_finite": true,
+      "attn_implementation": "eager",
+      "bf16_supported": false,
+      "device": "cuda",
+      "hidden_shape": [
+        1,
+        17,
+        1024
+      ],
+      "ok": true,
+      "selected_dtype": "torch.float32",
+      "use_safetensors": false
+    },
+    "ease_and_lapd": {
+      "ease_double_temp_guard_ok": true,
+      "ease_finite_topk": 20,
+      "lapd_parity_diff": 0.0,
+      "lapd_upstream_head_200": true,
+      "ok": true,
+      "relppr_smoke": 0.48052
+    },
+    "falcon7b_meta_config": {
+      "elapsed_sec": 0.706,
+      "excluded_files_count": 2,
+      "ignore_patterns": [
+        "*.bin",
+        "coreml/*"
+      ],
+      "model_class": "FalconForCausalLM",
+      "ok": true,
+      "param_count": 6921720704,
+      "safetensors_shards": 2,
+      "trust_remote_code": false
+    },
+    "tda_and_srtd": {
+      "coupled_null_a_exact_10_rate": 1.0,
+      "max_eta0": 0.267667,
+      "ok": true,
+      "srtd_max_asym": 0.0,
+      "srtd_max_diff": 0.0,
+      "tda_u32_ms_per_doc": 4.068,
+      "tda_within_10ms_gate": true
+    },
+    "tokenizers_and_clipping": {
+      "clipped_deberta_subwords": 421,
+      "clipped_roberta_subwords": 480,
+      "clipped_words": 349,
+      "fertilities": {
+        "counterfactual": {
+          "eligible_f_le_4": true,
+          "f_mod": 3,
+          "f_rob": 3
+        },
+        "electroencephalography": {
+          "eligible_f_le_4": true,
+          "f_mod": 3,
+          "f_rob": 4
+        },
+        "immunohistochemistry": {
+          "eligible_f_le_4": true,
+          "f_mod": 1,
+          "f_rob": 4
+        },
+        "quickly": {
+          "eligible_f_le_4": true,
+          "f_mod": 1,
+          "f_rob": 1
+        },
+        "the": {
+          "eligible_f_le_4": true,
+          "f_mod": 1,
+          "f_rob": 1
+        }
+      },
+      "ok": true
+    },
+    "versions_and_ijson": {
+      "hf_xet_high_performance": true,
+      "ijson_backend": "yajl2_c",
+      "ok": true,
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.0"
+    }
+  },
+  "generated_utc": "2026-12-06T07:04:04.676896+00:00",
+  "installed_packages": [
+    "ijson",
+    "protobuf>=7.36.1",
+    "ripser",
+    "gudhi"
+  ],
+  "status": "PASS",
+  "telemetry": {
+    "bf16_supported": false,
+    "compute_capability": "7.5",
+    "cpu_count": 2,
+    "cuda_available": true,
+    "disk_free_gib": 235.55,
+    "gpu_name": "Tesla T4",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "ram_gib": 12.67,
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.0",
+    "utc": "2026-12-06T07:02:06.001681+00:00",
+    "vram_free_gib": 14.46,
+    "vram_total_gib": 14.56
+  },
+  "wall_seconds": 122.69
+}

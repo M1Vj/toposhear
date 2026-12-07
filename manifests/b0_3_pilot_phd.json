@@ -1,0 +1,65 @@
+{
+  "artifacts": {
+    "results/b0_3_pilot_phd.parquet": {
+      "bytes": 119428,
+      "sha256": "bfa39f0a0a5c19f90df68319caba3f711f33c0e86aef747c3f980dce61438d9f"
+    }
+  },
+  "burst": "b0_3_pilot_phd",
+  "generated_utc": "2026-12-06T15:08:44.475887+00:00",
+  "inputs": {
+    "pilot_cache_sha256": "2dd3c933957697661339094f40dd0e61be1881a96e8ac653b510db0bc19b57fb",
+    "pilot_rows_verified": 897
+  },
+  "outputs": {
+    "b0_3_pilot_phd": {
+      "bytes": 119428,
+      "columns": [
+        "doc_id",
+        "phd_roberta_base",
+        "s1_static_c_h0_sum",
+        "s1_static_c_h0_mean",
+        "s1_static_c_h0_std",
+        "s1_static_c_h1_sum",
+        "s1_static_c_h1_count",
+        "s1_static_f_h0_sum",
+        "s1_static_f_h0_mean",
+        "s1_static_f_h0_std",
+        "s1_static_f_h1_sum",
+        "s1_static_f_h1_count",
+        "s1_static_all_h0_sum",
+        "s1_static_all_h0_mean",
+        "s1_static_all_h0_std",
+        "s1_static_all_h1_sum",
+        "s1_static_all_h1_count",
+        "phd_modernbert_large"
+      ],
+      "name": "b0_3_pilot_phd.parquet",
+      "rows": 897,
+      "sha256": "bfa39f0a0a5c19f90df68319caba3f711f33c0e86aef747c3f980dce61438d9f"
+    }
+  },
+  "status": "PASS",
+  "summary": {
+    "mean_phd_modernbert_large": 2.4572,
+    "mean_phd_roberta_base": 8.4769,
+    "rows": 897
+  },
+  "telemetry": {
+    "bf16_supported": true,
+    "compute_capability": "8.0",
+    "cpu_count": 12,
+    "cuda_available": true,
+    "disk_free_gib": 235.57,
+    "gpu_name": "NVIDIA A100-SXM4-40GB",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "ram_gib": 83.47,
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.0",
+    "utc": "2026-12-06T14:52:36.468468+00:00",
+    "vram_free_gib": 39.08,
+    "vram_total_gib": 39.49
+  },
+  "wall_seconds": 970.19
+}

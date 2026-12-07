@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "TOPOSHEAR: Cross-Partition Counterfactual Topological Shear for AI Text Detection"
+message: "If you use this software or its research artifacts, please cite it as below."
+type: software
+authors:
+  - family-names: "Mabansag"
+    given-names: "Vj Formaran"
+    alias: "M1Vj"
+    orcid: "https://orcid.org/0009-0003-3716-3129"
+    affiliation: "Visayas State University, Department of Computer Science and Technology"
+repository-code: "https://github.com/M1Vj/toposhear"
+url: "https://github.com/M1Vj/toposhear"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-07"
+keywords:
+  - "topological data analysis"
+  - "persistent homology"
+  - "AI text detection"
+  - "counterfactual attribution"
+  - "matched-null testing"
