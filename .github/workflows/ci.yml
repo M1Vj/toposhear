@@ -2,8 +2,13 @@ name: CI
 
 on:
   push:
-    branches: ["main", "feat/*"]
+    branches: ["main"]
   pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   unit-and-hygiene:
@@ -11,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.11", "3.12"]
+        python-version: ${{ fromJSON(github.event_name == 'pull_request' && '["3.12"]' || '["3.11","3.12"]') }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
